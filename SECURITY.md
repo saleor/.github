@@ -14,6 +14,8 @@ Whichever method you choose, you will be credited as the reporter once the annou
 
 A report must:
 
+- Cover only one security issue. If reporting multiple independent issues, submit
+  a separate report for each issue.
 - Be concise and limited to information relevant to understanding, reproducing
   and assessing the security issue. Avoid unnecessary explanations, repetition,
   or speculative analysis (such as RCAs)
